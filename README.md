@@ -51,6 +51,17 @@ Debug 版のアプリ ID は `org.schabi.newpipe.debug` です。通常版の `o
 
 詳細は `app/build.gradle.kts`、`gradle/libs.versions.toml`、`gradle.properties` を参照してください。
 
+## ソース一式の取得
+
+GitHub のファイル転送サイズに合わせ、ソースアーカイブを6分割して登録しています。`source-android5.zip.part00` から `source-android5.zip.part05` までの6ファイルをすべて同じディレクトリにダウンロードし、次を実行してください。
+
+```bash
+chmod +x join-source-archive.sh
+./join-source-archive.sh
+```
+
+スクリプトが分割ファイルを結合し、SHA-256 を照合してから `source-android5/` に展開します。
+
 ## 注意事項
 
 - 非公式の互換ポートです。TeamNewPipe が Android 5.1 での動作を保証するものではありません。
